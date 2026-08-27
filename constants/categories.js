@@ -1,0 +1,1 @@
+module.exports = ['bug', 'deadline', 'imposter', 'vibe-code']
